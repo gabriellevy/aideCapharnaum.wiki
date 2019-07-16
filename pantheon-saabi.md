@@ -1,3 +1,3 @@
-Tiamat :
-Houbal :
-Mardûk :
+* Tiamat :
+* Houbal :
+* Mardûk :
