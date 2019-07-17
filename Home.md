@@ -2,5 +2,6 @@ Ce repository a plusieurs buts :
 ### servir à créer un ou des logiciels d'aide à capharnaüm
 * [générateur de pnj](generateur-pnj) (selon ethnie, profession, sexe...)
 ### noter des bonnes règles alternatives
+* [défauts des persos avec compétences qui font plus d'échecs graves](qr)
 ### documenter des idées ou des aides pour scénarios
 * [Panthéon Saabi](pantheon-saabi)
