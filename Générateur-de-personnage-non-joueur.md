@@ -9,6 +9,7 @@ Prend en entrée quelques critères et affiche en sortie un exemple d'identité 
 
 ### Résultat
 * Nom complet ([prénom](https://fr.wikipedia.org/wiki/Liste_de_pr%C3%A9noms_arabes) + [nom](http://www.jeantosti.com/noms/a1.htm) )
+pour les noms shiradims cf livre de base p106
 * Portrait
 * métier
 * âge
