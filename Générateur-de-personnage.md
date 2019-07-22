@@ -1,3 +1,7 @@
+## Noms : 
+https://fr.wikipedia.org/wiki/Liste_de_pr%C3%A9noms_arabes
+
+
 ## Notes importante : 
 Il est tout à fait possible que le générateur donne des résultats illogiques comme un nain de 1m80. Ça n'a aucune importance car il ne s'agit que d'aiguiller Al Rawi en lui donnant un exemple rapide. À partir de là il peut broder comme il le souhaite.
 
