@@ -6,9 +6,33 @@
 
 ## Informations bonus : 
 ### Taille selon ethnie/sexe
-Ethnies                     Homme    Femme
-* Saabi/Shirades             170,4    158,5
-* Arakognans                 170,9    159,5
-* Dorkades                   183,1   168,5
-* Occidentins                174,6    161,7
-* Aganlanthéens              175,5    161,5
+Ethnies                         Homme           Femme
+Saabi/Shirades             160+2D10     148+2D10
+Arakognans                 160+2D10      149+2D10
+Dorkades                     185+2D10      175+2D10
+Occidentins                 164+2D10      151+2D10
+Aganlanthéens             165+2D10      151+2D10
+Al Fariqani                   160+2D10      151+2D10
+
+### embonpoint
+1 - 5 : Anorexique
+6 - 30 : Maigre
+30 - 80 : Normale
+81 - 95 : Embonpoint
+96 - 100 : Obèse
+
+### couleur Cheveux
+Saabi/Shirades            1-3 Châtain // 4-6 Brun // 7-9 Noir // 10 Roux
+Arakognans                 1-3 Châtain // 4-6 Brun // 7-10 Noir
+Dorkades                     1-4 Blond // 5-7 Roux // 8-10 Brun
+Occidentins                 1-2 Châtain //3-4 Brun // 5-6 Noir // 7-8 Blond // 9-10 Roux
+Aganlanthéens             1-4 Noir // 5-7 Brun //8-10 Blond
+Al Fariqani                   1-9 Noir // 10 Autre
+
+### couleur Yeux
+Saabi/Shirades            1-2 Noisette // 3-7 Noir // 8-9 Vert // 10 Bleu
+Arakognans                 1-2 Noisette // 3-5 Noir // 6-8 Vert // 9-10 Bleu
+Dorkades                     1 - 5 Bleu // 6-8 Noisette // 9-10 Vert
+Occidentins                 1-3 Bleu // 4-6 Noir // 7-9 Noisette/ 10 Vert
+Aganlanthéens             1-3 Noisette // 4-7 Noir // 8-10 Marron
+Al Fariqani                   1-9 Noir // 10 Ambre
