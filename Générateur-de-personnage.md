@@ -1,4 +1,5 @@
-
+## Notes importante : 
+Il est tout à fait possible que le générateur donne des résultats illogiques comme un nain de 1m80. Ça n'a aucune importance car il ne s'agit que d'aiguiller Al Rawi en lui donnant un exemple rapide. À partir de là il peut broder comme il le souhaite.
 
 
 
@@ -36,3 +37,6 @@ Dorkades                     1 - 5 Bleu // 6-8 Noisette // 9-10 Vert
 Occidentins                 1-3 Bleu // 4-6 Noir // 7-9 Noisette/ 10 Vert
 Aganlanthéens             1-3 Noisette // 4-7 Noir // 8-10 Marron
 Al Fariqani                   1-9 Noir // 10 Ambre
+
+## 1D3 -1 signe particulier parmi les suivants
+Nain, Horrible cicatrice sur le visage, Manchot, Borgne, Une seule jambe, Cul de jatte, Un bras bien plus musclé que l'autre, 
