@@ -1,6 +1,7 @@
 Ce repository a plusieurs buts : 
 ### servir à créer un ou des logiciels d'aide à capharnaüm
 * [générateur de pnj](Générateur-de-personnage) (selon ethnie, profession, sexe...)
+* table d'événement de figures plus développée cf [exemple](http://o2.chrome.prod.free.fr/JDR/CAPHARNAUM/FILES/caph_table_des_figures.pdf)
 ### noter des bonnes règles alternatives
 * [défauts des persos avec compétences qui font plus d'échecs graves](qr)
 ### documenter des idées ou des aides pour scénarios
