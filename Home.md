@@ -7,6 +7,7 @@ Ce repository a plusieurs buts :
 ### documenter des idées ou des aides pour scénarios
 * [Panthéon Saabi](pantheon-saabi)
 * [Panthéon agalanthéen](pantheon-agalantheen)
+* [Proverbes Saabi](proverbes-saabi)
 ### divers
 * [Musiques](Musiques)
 idées images : 
