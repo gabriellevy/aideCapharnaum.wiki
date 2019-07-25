@@ -1,7 +1,17 @@
 Prend en entrée quelques critères et affiche en sortie un exemple d'identité de personnage.
 
 ### Critères
-* peuple (défaut Saabi, Shiradim, Escarte, Agalenthéen)
+* peuple (défaut Saabi, Shiradim, Escarte, Agalanthéen, aléatoire sud jazirat, aléatoire capharnaüm)
+ALEATOIRE SUD
+Saabi : 65 %
+Shiradim : 20%
+Agalanthéen : 10%
+Escarte : 5%
+ALEATOIRE NORD
+Saabi : 30 %
+Shiradim : 35%
+Agalanthéen : 20%
+Escarte : 15%
 * sexe (défaut mâle, femelle, aléatoire)
 * tranche d'âge (défaut adulte environ 35 ans, enfant, jeune, vieux, aléatoire)
 * métier  (défaut marchand, ..., aléatoire)
