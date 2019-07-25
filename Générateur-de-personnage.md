@@ -2,11 +2,13 @@ Prend en entrée quelques critères et affiche en sortie un exemple d'identité 
 
 ### Critères
 * peuple (défaut Saabi, Shiradim, Escarte, Agalanthéen, aléatoire sud jazirat, aléatoire capharnaüm)
+
 ALEATOIRE SUD
 Saabi : 65 %
 Shiradim : 20%
 Agalanthéen : 10%
 Escarte : 5%
+
 ALEATOIRE NORD
 Saabi : 30 %
 Shiradim : 35%
