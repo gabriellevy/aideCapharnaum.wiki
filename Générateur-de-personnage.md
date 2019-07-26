@@ -76,3 +76,6 @@ Nain, Horrible cicatrice sur le visage, Manchot, Borgne, Une seule jambe, Cul de
 
 ## 1D3 -1 attitude psychologique un peu extrême chez lui
 Bienveillant, Malveillant, Silencieux, disert, Mal élevé, Peureux, Courageux, Simple, Excentrique, Egoïste, Altruiste, Manipulateur, Fiable, Rêveur, attentif, Discipliné, Indiscipliné, Pacifique, Violent, Autocrate, Démocrate, Solitaire, sociable, Fier, effacé, Ardent, contenu, Brouillon, méthodique, Mystique, cartésien, Pieux, athée, Débrouillard, empoté, Diplomate, franc/brut de décoffrage, Cruel, magnanime, drogué, alcolique, accroc aux femmes/hommes, homosexuel, phobie, Schizophrène (hallucinations, trouble du comportement), Paranoïaque, double personnalité, Hystérique, Monomaniaque, Sadique, Masochiste, Maniaque, TOC, Mythomane
+
+## Métier
+Hermite, Noble/courtisan, Voleur, Aubergiste, Dresseur/palefrenier, Ingénieur/architecte, Erudit, Diplomatie, Assassin, Espion, artisan,forgeron, alchimiste,artisan d’art, Herboriste, cultivateur, bûcheron, mineur, chasseur, Eleveur, Pêcheur, Soldat, bandit, mercenaire, artilleur, tireur, cavalier, Marchand, Banquier/prêteur, Guérisseur/médecin, Prêtre/moine, Paladin, Mage, Vagabond, nomade, Officier, musicien, sculpteur, peintre, comédien, artiste de cirque, danseur, poète , chanteur, Prédicateur, Précepteur, Guerrier-mage, Marin, Explorateur, Escroc
