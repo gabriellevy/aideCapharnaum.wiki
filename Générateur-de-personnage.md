@@ -71,5 +71,8 @@ Occidentins                 1-3 Bleu // 4-6 Noir // 7-9 Noisette/ 10 Vert
 Aganlanthéens             1-3 Noisette // 4-7 Noir // 8-10 Marron
 Al Fariqani                   1-9 Noir // 10 Ambre
 
-## 1D3 -1 signe particulier parmi les suivants
-Nain, Horrible cicatrice sur le visage, Manchot, Borgne, Une seule jambe, Cul de jatte, Un bras bien plus musclé que l'autre, 
+## 1D3 -1 signe particulier physique parmi les suivants
+Nain, Horrible cicatrice sur le visage, Manchot, Borgne, Une seule jambe, Cul de jatte, Un bras bien plus musclé que l'autre, très laid, tatouage religieux, tatouage tribal, tatouage sentimental (famille, pays), piercing, brûlure, 
+
+## 1D3 -1 attitude psychologique un peu extrême chez lui
+Bienveillant, Malveillant, Silencieux, disert, Mal élevé, Peureux, Courageux, Simple, Excentrique, Egoïste, Altruiste, Manipulateur, Fiable, Rêveur, attentif, Discipliné, Indiscipliné, Pacifique, Violent, Autocrate, Démocrate, Solitaire, sociable, Fier, effacé, Ardent, contenu, Brouillon, méthodique, Mystique, cartésien, Pieux, athée, Débrouillard, empoté, Diplomate, franc/brut de décoffrage, Cruel, magnanime, drogué, alcolique, accroc aux femmes/hommes, homosexuel, phobie, Schizophrène (hallucinations, trouble du comportement), Paranoïaque, double personnalité, Hystérique, Monomaniaque, Sadique, Masochiste, Maniaque, TOC, Mythomane
