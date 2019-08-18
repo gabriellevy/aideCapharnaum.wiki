@@ -9,3 +9,7 @@ Répertorié ici pour plus de clarté. Mais personnellement je n'hésite pas à 
 * **Mercurianus** : Dieu des Marchands
 * **Néréa** : Déesse de la fertilité et de la mer - Un des premiers dieux sortis de l'oeuf couvé par Utaax
 * **Zamul** : Un des premiers dieux sortis de l'oeuf couvé par Utaax
+
+
+Inventions de joueurs :
+http://cercle.capharnaum.free.fr/forum/viewtopic.php?id=72
