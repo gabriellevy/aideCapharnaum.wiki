@@ -1,7 +1,7 @@
 [À faire](À-faire)
 
 Ce repository a plusieurs buts : 
-### servir à créer un ou des logiciels d'aide à capharnaüm
+### servir à créer un ou des logiciels d'aide au jeu de rôle capharnaüm
 * [générateur de pnj](Générateur-de-personnage) (selon ethnie, profession, sexe...)
 * table d'événement de figures plus développée cf [exemple](http://o2.chrome.prod.free.fr/JDR/CAPHARNAUM/FILES/caph_table_des_figures.pdf)
 ### noter des bonnes règles alternatives
