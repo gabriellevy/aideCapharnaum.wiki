@@ -8,7 +8,7 @@ Ce repository a plusieurs buts :
 * [défauts des persos avec compétences qui font plus d'échecs graves](qr)
 ### documenter des idées ou des aides pour scénarios
 * [Panthéon Saabi](pantheon-saabi)
-* [Panthéon agalanthéen](pantheon-agalantheen)
+* [Panthéon agalanthéen](Panthéon-agalanthéen)
 * [Proverbes Saabi](proverbes-saabi)
 ### divers
 * [Musiques](Musiques)
