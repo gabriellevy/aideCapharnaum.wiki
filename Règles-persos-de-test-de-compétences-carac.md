@@ -32,4 +32,10 @@ Arrive quand on échoue au jet de réussite et qu'on a en plus une qualité de 0
 Même fonctionnement. Elles sont plus difficiles à obtenir de base mais les vantardises peuvent très largement les améliorer. Le dé de réussite compte pour les triples.
 
 Le système ne nécessite normalement pas de changer les seuils de réussite des aventures. Un incpable à une tâche particulière obtiendra 5 au maximum (carac 1 + comp 0 + 4 sur un D4) et une légende vivante obtiendra au mieux 32 (carac 6 + comp 6 + 20 sur 1D20) voire plus si il accumule des 6 sur un dé dragon mais très improbable.
+
 ## Système d'abréviation des combats
+Pour les gens qui n'aiment pas les combats en général.
+Estimer la puissance de chaque équipe : 
+Capacité de combat de perso = coordination + puissance + souffle + armes + épreuve
+S'y ajoute une estimation de la puissance magique du perso en combat. Elle peut donc être égale à 0 si le perso sait juste parler aux chameaux mais très élevée si il a 5 en verbe mahique et crée et contrôle plusieurs épées volantes en même temps (+12 à sa capacité de combat)
+Pour chaque personnage supplémentaire on additionne les valeurs ce capacité de combat.
