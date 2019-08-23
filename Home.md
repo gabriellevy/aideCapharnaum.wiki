@@ -13,5 +13,5 @@ Ce repository a plusieurs buts :
 * [Proverbes Saabi](proverbes-saabi)
 ### divers
 * [Musiques](Musiques)
-idées images : 
+* idées images : 
 http://cercle.capharnaum.free.fr/forum/viewtopic.php?id=58
