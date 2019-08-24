@@ -2,7 +2,6 @@
 
 continuer à ajouter des noms
 - saabi
-- agalanthéen
 - noms de famille dorkade
 
 ajouter des caracs et compétences (=> selon métiers)
