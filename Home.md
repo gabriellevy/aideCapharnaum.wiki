@@ -8,6 +8,7 @@ Ce repository a plusieurs buts :
 * [défauts des persos avec compétences qui font plus d'échecs graves](défauts-des-persos-avec-compétences-qui-font-plus-d'échecs-graves)
 * [Règles persos de tests de compétences](Règles-persos-de-test-de-compétences-carac)
 * [Caractéristique "Sens"](Rendre-la-sagesse-moins-fourre-tout)
+* [idées en vrac](Idées-en-vrac)
 ### documenter des idées ou des aides pour scénarios
 * [Panthéon Saabi](pantheon-saabi)
 * [Panthéon agalanthéen](Panthéon-agalanthéen)
