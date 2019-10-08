@@ -3,5 +3,7 @@ ajouter des caracs et compétences (=> selon métiers)
 
 ajouter les clans et les paroles ? (selon métiers et peuples)
 
+mettre à disposition ce repo sur le site : http://cercle.capharnaum.free.fr/ en y ajoutant des captures d'écran et des explications
+
 ------------------
 Livre-jeu : adapter le scénario de base "un amour plus dur que la pierre" en jeu en solo pour un aventurier prétiré (guerrier obligatoirement et non magicien)
